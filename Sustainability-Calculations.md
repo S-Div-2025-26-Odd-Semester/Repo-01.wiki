@@ -1,1 +1,20 @@
-sid
+
+| Consumables | Quantity | Length (m) | Width (m) | Thickness (m) | Weight (kg) | Volume (m^3) | Unit Embodied Energy (MJ/m^3) | Total Embodied Energy (MJ) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Acrylic sheet** | 20 | 0.30 | 0.30 | 0.01 | 21.6 | 0.018 | 140400 | 2527.2 |
+| **Stud 8mm** | 1 | - | - | - | 0.5 | - | 1193400 | 76.5 |
+| **Foam board** | 2 | 0.30 | 0.30 | 0.01 | 0.116 | 0.0018 | 5270 | 9.486 |
+| **Nylon rod** | 5 | - | - | - | 0.5 | - | 168720 | 74 |
+| **Nut and bolt** | 5 | - | - | - | 0.5 | - | 1193400 | 76.5 |
+| **Total** | - | - | - | - | - | - | - | **2763.686** |
+
+
+### **Acrylic sheet**
+
+Lower Embodied Energy: Acrylic sheet has a lower embodied energy compared to materials like glass or metal. The manufacturing process of acrylic sheets requires less energy, resulting in a reduced environmental impact.
+
+Energy-Efficient Production: The production of acrylic sheet involves less energy-intensive processes compared to alternatives. This lower energy requirement contributes to a reduced carbon footprint during manufacturing.
+
+Recyclability: Acrylic sheet is recyclable, allowing for the reuse of materials and reducing the need for energy-intensive production from raw resources. Proper recycling practices can further decrease the overall embodied energy associated with acrylic sheet usage.
+
+Lightweight Construction: Acrylic sheet is lightweight, which leads to lower transportation energy costs. Its reduced weight translates to improved energy efficiency during transportation, contributing to lower carbon emissions.
