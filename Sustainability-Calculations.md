@@ -18,3 +18,9 @@ Energy-Efficient Production: The production of acrylic sheet involves less energ
 Recyclability: Acrylic sheet is recyclable, allowing for the reuse of materials and reducing the need for energy-intensive production from raw resources. Proper recycling practices can further decrease the overall embodied energy associated with acrylic sheet usage.
 
 Lightweight Construction: Acrylic sheet is lightweight, which leads to lower transportation energy costs. Its reduced weight translates to improved energy efficiency during transportation, contributing to lower carbon emissions.
+
+## **Stud 8mm & Nut and bolt (Steel Components)**
+High Durability and Strength: Steel components like studs, nuts, and bolts provide exceptional mechanical strength and longevity. Their resistance to physical stress ensures a long product lifespan, reducing the need for frequent replacement and the associated energy costs of manufacturing new parts,
+Recyclability,Lightweight Construction.
+
+
